@@ -1,13 +1,20 @@
 **A simple and production-ready API built using FastAPI to serve machine learning models.**
+
 This project includes:
 
 1.A trained ML model stored in the models/ folder
+
 2. A main.py FastAPI server
+
 3. A clean environment setup using requirements.txt
 
+
 **How to test?**
+
 Clone the repo and run 'pip install -r requirements.txt'
+
 uvicorn main:app --reload
+
 
 Sample example:
 {
